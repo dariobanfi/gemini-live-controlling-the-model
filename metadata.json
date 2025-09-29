@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Live Chatty Agent",
+  "description": "A web application that allows users to have a real-time voice conversation with a chatty AI agent powered by the Gemini Live API. Users can start the conversation and silence the agent on command.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
